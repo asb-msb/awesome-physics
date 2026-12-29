@@ -1,34 +1,34 @@
-# Awesome Physics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Physics
 
-[![DOI](https://zenodo.org/badge/1115459246.svg)](https://doi.org/10.5281/zenodo.19681720) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115459246.svg)](https://doi.org/10.5281/zenodo.19681720)
+
+## Table of Contents
+
+- [Foundations & References](#foundations-references)
+- [Classical Physics](#classical-physics)
+- [Modern & Theoretical Physics](#modern-theoretical-physics)
+- [Quantum Physics](#quantum-physics)
+- [Astrophysics & Cosmology](#astrophysics-cosmology)
+- [Condensed Matter & Materials Science](#condensed-matter-materials-science)
+- [Nuclear & Particle Physics](#nuclear-particle-physics)
+- [Computational Physics](#computational-physics)
+- [Simulation & Modeling Tools](#simulation-modeling-tools)
+- [Data, Repositories & Open Science](#data-repositories-open-science)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of resources for **physics**, including theory, simulation tools, computational frameworks, datasets, open-source software, and learning materials across classical, modern, and applied physics.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Foundations & References](#foundations--references)
-- [Classical Physics](#classical-physics)
-- [Modern & Theoretical Physics](#modern--theoretical-physics)
-- [Quantum Physics](#quantum-physics)
-- [Astrophysics & Cosmology](#astrophysics--cosmology)
-- [Condensed Matter & Materials Science](#condensed-matter--materials-science)
-- [Nuclear & Particle Physics](#nuclear--particle-physics)
-- [Computational Physics](#computational-physics)
-- [Simulation & Modeling Tools](#simulation--modeling-tools)
-- [Data, Repositories & Open Science](#data-repositories--open-science)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & References
 
@@ -112,16 +112,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [MIT OpenCourseWare Physics](https://ocw.mit.edu/courses/physics/) – Free university-level physics courses.
 - [Khan Academy Physics](https://www.khanacademy.org/science/physics) – Beginner-friendly physics tutorials.
 - [Physics LibreTexts](https://phys.libretexts.org/) – Open-access physics textbooks and learning modules.
 
 ### Guides
+
 - [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu/) – Conceptual physics reference with visual explanations.
 - [The Feynman Lectures](https://www.feynmanlectures.caltech.edu/) – Classic lectures on physics fundamentals.
 - [Physics Today](https://physicstoday.scitation.org/) – News and analysis in modern physics research.
 
 ### Courses
+
 - *Classical Mechanics* – Undergraduate-level mechanics curriculum.
 - *Quantum Mechanics* – Core course covering wave mechanics and operators.
 - *Statistical Mechanics* – Course on thermodynamics and ensemble theory.
@@ -141,4 +144,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
