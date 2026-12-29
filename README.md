@@ -113,6 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ### Tutorials
 
+- [AgentFEM Gallery](https://lab.haoming-luo.com/gallery/en.html) - Interactive finite-element physics exercises with worked examples, saved simulation results, analytical comparisons, downloadable data, and offline classroom materials.
 - [MIT OpenCourseWare Physics](https://ocw.mit.edu/courses/physics/) – Free university-level physics courses.
 - [Khan Academy Physics](https://www.khanacademy.org/science/physics) – Beginner-friendly physics tutorials.
 - [Physics LibreTexts](https://phys.libretexts.org/) – Open-access physics textbooks and learning modules.
