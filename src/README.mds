@@ -70,6 +70,7 @@ toc = auto
     | - [Julia Physics Ecosystem](https://juliaphysics.github.io/) – High-performance physics packages written in Julia.
     | - [MATLAB](https://www.mathworks.com/products/matlab.html) – Numerical computing environment widely used in physics.
     | - [PETSc](https://petsc.org/) – Scalable solvers for large-scale scientific computation.
+    | - [PhysResearch](https://github.com/MS-AGI/PhysResearch) - Open-source Python framework for theoretical and computational physics, supporting LaTeX/tensor equations, neural and classical PDE solvers, and conservation-law verification.
   }
 
   section "Simulation & Modeling Tools" {
