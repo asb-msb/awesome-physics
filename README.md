@@ -92,6 +92,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Julia Physics Ecosystem](https://juliaphysics.github.io/) – High-performance physics packages written in Julia.
 - [MATLAB](https://www.mathworks.com/products/matlab.html) – Numerical computing environment widely used in physics.
 - [PETSc](https://petsc.org/) – Scalable solvers for large-scale scientific computation.
+- [PhysResearch](https://github.com/MS-AGI/PhysResearch) – Research framework for theoretical and computational physics combining symbolic tensor/variational calculus, classical solvers, domain toolkits, data-to-pde/ode and backend-agnostic (tf,paddle,torch,jax) neural PDE solvers, both,forward and inverse problems.
+
 
 ## Simulation & Modeling Tools
 
