@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115459246.svg)](https://doi.org/10.5281/zenodo.19681720)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115459246.svg)](https://doi.org/10.5281/zenodo.19681720)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of resources for **physics**, including theory, simulation tools, computational frameworks, datasets, open-source software, and learning materials across classical, modern, and applied physics.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -113,7 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ### Tutorials
 
-- [AgentFEM Gallery](https://lab.haoming-luo.com/gallery/en.html) - Interactive finite-element physics exercises with worked examples, saved simulation results, analytical comparisons, downloadable data, and offline classroom materials.
+- [AgentFEM Gallery](https://lab.haoming-luo.com/gallery/en.html) — Interactive finite-element physics exercises with worked examples, saved simulation results, analytical comparisons, downloadable data, and offline classroom materials.
 - [MIT OpenCourseWare Physics](https://ocw.mit.edu/courses/physics/) – Free university-level physics courses.
 - [Khan Academy Physics](https://www.khanacademy.org/science/physics) – Beginner-friendly physics tutorials.
 - [Physics LibreTexts](https://phys.libretexts.org/) – Open-access physics textbooks and learning modules.
@@ -132,10 +132,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- [Awesome Mathematics](https://github.com/brandonhimpfen/awesome-mathematics)
-- [Awesome Quantum Computing](https://github.com/brandonhimpfen/awesome-quantum-computing)
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science)
-- [Awesome Scientific Computing](https://github.com/brandonhimpfen/awesome-scientific-computing)
+- [Awesome Mathematics](https://github.com/awelist/awesome-mathematics)
+- [Awesome Quantum Computing](https://github.com/awelist/awesome-quantum-computing)
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science)
+- [Awesome Scientific Computing](https://github.com/awelist/awesome-scientific-computing)
 
 ## Contribute
 
